@@ -1,0 +1,18 @@
+{
+  "ai": {
+    "model": "gemini-3-flash-preview",
+    "prompt": "A seguir é uma lista de commits realizados no dia, a sua função é traduzir estes commits para o Português e você deve deixar a linguagem o mais próximo de uma linguagem neutra, sem muitos termos técnicos para fácil entendimento da gestão, o título do commit não deve entrar no seu resumo, é preferivel que cada linha do commit se torne uma linha bem explicada no seu resumo, o seu output deve ser apenas o resumo, sem mais nenhuma informação, e cada item do seu resumo deve começar com '- ', os commits estão em ordem inversa, então você deve começar o resumo pelo último commit e terminar com o primeiro."
+  },
+  "email": {
+    "subject": "Checklist de Atividades | [DAY]",
+    "from_name": "bryan.silveira@galligroup.com.br",
+    "to": [
+      "gabriel@gabrielgalli.adv.br"
+    ],
+    "signature": "Esta mensagem e todos os arquivos a ela associados (conjuntamente denominados o “Conteúdo”) são para uso exclusivo do(s) destinatário(s). O Conteúdo é confidencial e pode conter informações particulares ou informações sujeitas a direitos autorais ou ainda constituir sigilo comercial ou informação privilegiada. Os pontos de vista ou as opiniões expressas nesta mensagem não representam necessariamente os pontos de vista ou opiniões da GALLI Group e das empresas pertencentes à GALLI Group, podendo representar somente a expressão do ponto de vista ou da opinião do seu autor. Se V.Sa. não for o destinatário alvo deste e-mail, não lhe será permitido usá-lo, imprimi-lo, copiá-lo, armazená-lo, retransmiti-lo, divulgá-lo nem tampouco agir com fundamento no Conteúdo. Destrua todas as cópias da mensagem e de todos os arquivos a ela associados e comunique imediatamente o remetente a respeito do erro de endereçamento. Agradecemos por sua cooperação. \nThis message and all files associated with it (collectively referred to as the “Content”) are intended solely for the use of the recipient(s). The Content is confidential and may contain private information, information subject to copyright, trade secrets, or privileged information. The views or opinions expressed in this message do not necessarily represent those of GALLI Group or its affiliated companies and may represent solely the author’s personal views or opinions. If you are not the intended recipient of this email, you are strictly prohibited from using, printing, copying, storing, retransmitting, disclosing, or otherwise acting upon the Content. Please destroy all copies of the message and any associated files, and immediately notify the sender regarding the addressing error. We appreciate your cooperation.",
+    "image_url": "https://galli-signature.vercel.app/image.png"
+  },
+  "editor": {
+    "command": "code"
+  }
+}

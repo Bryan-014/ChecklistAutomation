@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "key": "CRM",
+      "name": "CRM GALLI Group",
+      "path": "/home/ti/dev/CRM"
+    },
+    {
+      "key": "SGI",
+      "name": "SGI Ambientalli",
+      "path": "/home/ti/dev/SGI-Ambientalli"
+    },
+    {
+      "key": "CA",
+      "name": "Automação de Checklist",
+      "path": "/home/ti/dev/CA"
+    }
+  ]
+}
